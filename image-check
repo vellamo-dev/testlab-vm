@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# @file: image-check
+# @brief: Runs the image-check command from the project folder.
+# @description: Runs the image-check command from the project folder.
+# @group: testlab-vm
+# @category: entry
+# @license: AGPL-3.0-or-later
+# @license-url: https://github.com/vellamo-dev/testlab-vm/blob/HEAD/LICENSE
+# @author: Vellamo.fyi
+# @copyright: Copyright (c) 2026 Vellamo.fyi
+
+exec bash "$(CDPATH='' cd -P -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)/src/app/lib/cli/cmd.image-check.sh" "$@"

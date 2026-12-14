@@ -1,0 +1,16 @@
+# Private settings for image-push (keep the example)
+/.env
+/.env.*
+!/.env.example
+
+# Build output and work files
+artifacts/*
+!artifacts/.gitkeep
+*.part
+*.log
+
+# macOS and editor files
+.DS_Store
+._*
+*.swp
+*~
